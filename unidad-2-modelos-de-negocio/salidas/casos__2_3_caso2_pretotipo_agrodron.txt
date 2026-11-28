@@ -1,0 +1,9 @@
+=== ANÁLISIS ESTADÍSTICO DE EXPERIMENTO DE PRETOTIPADO: AGRODRON MX ===
+Total de Agricultores que Visitaron la Página: 2,800
+Clics en Contratar: 310 (11.1%)
+Parcelas Registradas: 120 (4.3%)
+Depósitos de $500 MXN en Garantía Recibidos: 48 (1.71%)
+Costo Publicitario por Cliente Validado: $83.33 MXN
+
+Prueba Chi-Cuadrado de Significancia (p-valor): 1.4547e-04
+Veredicto del Experimento: HIPÓTESIS DE NEGOCIO VALIDADA CON RIGOR CIENTÍFICO. PROCEDER CON LEASING GRADUAL.

@@ -1,0 +1,161 @@
+sku,nombre,ABC,XYZ,stock,stock_seguridad,punto_reorden,pedir
+RB-0001,Balatas delanteras Tsuru,A,X,14,5.0,10.0,0
+RB-0002,Amortiguador trasero Jetta,A,X,6,3.0,6.0,0
+RB-0003,Filtro de aceite Chevy,A,X,25,3.0,7.0,0
+RB-0004,Bateria Ranger,B,X,0,1.0,2.0,2
+RB-0005,Bomba de agua Sentra,A,X,3,1.0,2.0,0
+RB-0006,Bomba de agua Jetta,D,-,8,0.0,0.0,0
+RB-0007,Kit de clutch Jetta,C,Z,2,1.0,2.0,0
+RB-0008,Aceite 20W50 Sentra,D,-,4,0.0,0.0,0
+RB-0009,Marcha Pointer,B,Y,1,1.0,2.0,1
+RB-0010,Filtro de gasolina Chevy,C,Z,1,1.0,2.0,1
+RB-0011,Disco de freno Ranger,C,Z,1,1.0,2.0,1
+RB-0012,Kit de clutch Ranger,B,Y,3,1.0,2.0,0
+RB-0013,Bateria Tsuru,C,Z,2,1.0,2.0,0
+RB-0014,Cilindro maestro Ranger,C,Y,2,1.0,2.0,0
+RB-0015,Flecha homocinetica Corolla,B,Z,4,1.0,2.0,0
+RB-0016,Disco de freno Sentra,C,Z,1,1.0,2.0,1
+RB-0017,Alternador Ranger,C,Z,2,1.0,2.0,0
+RB-0018,Rotula Sentra,D,-,3,0.0,0.0,0
+RB-0019,Cople Aveo,C,Z,1,1.0,2.0,1
+RB-0020,Resorte Sentra,B,Y,4,2.0,3.0,0
+RB-0021,Aceite de transmision Tsuru,D,-,10,0.0,0.0,0
+RB-0022,Bomba de agua Aveo,D,-,15,0.0,0.0,0
+RB-0023,Calavera Tsuru,D,-,11,0.0,0.0,0
+RB-0024,Disco de freno Civic,D,-,4,0.0,0.0,0
+RB-0025,Faro delantero Tsuru,A,Y,11,2.0,3.0,0
+RB-0026,Termostato Tsuru,D,-,13,0.0,0.0,0
+RB-0027,Termostato Civic,A,X,51,4.0,8.0,0
+RB-0028,Filtro de aceite Pointer,B,X,5,1.0,2.0,0
+RB-0029,Espejo lateral Pointer,D,-,12,0.0,0.0,0
+RB-0030,Aceite 5W30 Corolla,B,Y,9,2.0,3.0,0
+RB-0031,Bomba de agua Civic,C,Z,1,1.0,2.0,1
+RB-0032,Kit de clutch Corolla,A,Y,7,2.0,3.0,0
+RB-0033,Marcha Ranger,C,Z,2,1.0,2.0,0
+RB-0034,Alternador Civic,B,Y,6,2.0,3.0,0
+RB-0035,Amortiguador delantero Ranger,B,Y,2,1.0,2.0,0
+RB-0036,Espejo lateral Sentra,B,Y,4,1.0,2.0,0
+RB-0037,Termostato Aveo,C,Y,2,1.0,2.0,0
+RB-0038,Cables de bujia Tsuru,B,Y,7,2.0,3.0,0
+RB-0039,Terminal de direccion Aveo,D,-,12,0.0,0.0,0
+RB-0040,Amortiguador delantero Aveo,C,Y,4,1.0,2.0,0
+RB-0041,Rotula Aveo,D,-,7,0.0,0.0,0
+RB-0042,Filtro de aceite Aveo,C,Z,2,1.0,2.0,0
+RB-0043,Filtro de aire Civic,C,Z,2,1.0,2.0,0
+RB-0044,Filtro de aceite Sentra,B,X,5,1.0,2.0,0
+RB-0045,Cuarto de direccionales Ranger,B,Y,14,1.0,2.0,0
+RB-0046,Balatas delanteras Pointer,D,-,15,0.0,0.0,0
+RB-0047,Balatas delanteras Jetta,B,Y,5,1.0,2.0,0
+RB-0048,Faro delantero Chevy,B,Y,1,1.0,2.0,1
+RB-0049,Marcha Civic,B,Y,8,1.0,2.0,0
+RB-0050,Anticongelante Civic,D,-,2,0.0,0.0,0
+RB-0051,Mangueras de freno Jetta,C,Y,10,1.0,2.0,0
+RB-0052,Aceite 20W50 Ranger,C,Y,2,1.0,2.0,0
+RB-0053,Amortiguador trasero Corolla,B,Z,5,1.0,2.0,0
+RB-0054,Cables de bujia Jetta,D,-,12,0.0,0.0,0
+RB-0055,Amortiguador delantero Sentra,A,X,29,2.0,4.0,0
+RB-0056,Kit de clutch Civic,B,Y,2,1.0,2.0,0
+RB-0057,Bateria Civic,D,-,9,0.0,0.0,0
+RB-0058,Calavera Aveo,C,Z,1,1.0,2.0,1
+RB-0059,Calavera Corolla,C,Z,5,1.0,2.0,0
+RB-0060,Termostato Sentra,B,X,9,1.0,2.0,0
+RB-0061,Terminal de direccion Civic,B,X,3,1.0,2.0,0
+RB-0062,Marcha Tsuru,D,-,2,0.0,0.0,0
+RB-0063,Flecha homocinetica Chevy,A,X,44,3.0,6.0,0
+RB-0064,Cilindro maestro Jetta,C,Z,2,1.0,2.0,0
+RB-0065,Espejo lateral Tsuru,B,Y,2,1.0,2.0,0
+RB-0066,Bobina de ignicion Corolla,C,Z,0,1.0,2.0,2
+RB-0067,Balatas traseras Pointer,D,-,2,0.0,0.0,0
+RB-0068,Kit de clutch Aveo,C,Z,1,1.0,2.0,1
+RB-0069,Alternador Chevy,D,-,3,0.0,0.0,0
+RB-0070,Alternador Tsuru,C,Z,1,1.0,2.0,1
+RB-0071,Filtro de gasolina Pointer,A,X,2,3.0,6.0,4
+RB-0072,Disco de freno Corolla,D,-,8,0.0,0.0,0
+RB-0073,Cables de bujia Corolla,D,-,13,0.0,0.0,0
+RB-0074,Cuarto de direccionales Corolla,B,Y,4,1.0,2.0,0
+RB-0075,Mangueras de freno Chevy,C,Y,5,1.0,2.0,0
+RB-0076,Filtro de cabina Corolla,B,X,0,1.0,2.0,2
+RB-0077,Cuarto de direccionales Tsuru,B,Y,5,1.0,2.0,0
+RB-0078,Banda de distribucion Civic,A,X,1,3.0,6.0,5
+RB-0079,Terminal de direccion Pointer,D,-,14,0.0,0.0,0
+RB-0080,Cables de bujia Pointer,A,X,87,3.0,9.0,0
+RB-0081,Bujias Sentra,D,-,15,0.0,0.0,0
+RB-0082,Aceite 5W30 Sentra,C,Y,2,1.0,2.0,0
+RB-0083,Anticongelante Tsuru,D,-,12,0.0,0.0,0
+RB-0084,Kit de clutch Chevy,A,X,11,1.0,2.0,0
+RB-0085,Resorte Civic,B,X,2,1.0,2.0,0
+RB-0086,Termostato Ranger,A,X,20,2.0,3.0,0
+RB-0087,Balero de clutch Aveo,A,X,28,2.0,3.0,0
+RB-0088,Flecha homocinetica Ranger,B,Y,6,1.0,2.0,0
+RB-0089,Filtro de cabina Tsuru,B,X,7,2.0,3.0,0
+RB-0090,Alternador Aveo,D,-,2,0.0,0.0,0
+RB-0091,Cables de bujia Ranger,C,Z,1,1.0,2.0,1
+RB-0092,Rotula Corolla,D,-,7,0.0,0.0,0
+RB-0093,Espejo lateral Civic,C,Z,2,1.0,2.0,0
+RB-0094,Filtro de cabina Pointer,B,X,14,2.0,3.0,0
+RB-0095,Aceite 5W30 Jetta,D,-,14,0.0,0.0,0
+RB-0096,Amortiguador trasero Tsuru,D,-,15,0.0,0.0,0
+RB-0097,Bobina de ignicion Sentra,D,-,14,0.0,0.0,0
+RB-0098,Amortiguador trasero Civic,C,Y,2,1.0,2.0,0
+RB-0099,Filtro de gasolina Tsuru,C,Y,1,1.0,2.0,1
+RB-0100,Aceite de transmision Corolla,A,X,14,2.0,4.0,0
+RB-0101,Amortiguador delantero Civic,D,-,15,0.0,0.0,0
+RB-0102,Bateria Pointer,B,Y,2,1.0,2.0,0
+RB-0103,Banda de distribucion Ranger,B,Y,7,1.0,2.0,0
+RB-0104,Alternador Jetta,D,-,7,0.0,0.0,0
+RB-0105,Junta de cabeza Corolla,C,Z,1,1.0,2.0,1
+RB-0106,Filtro de cabina Chevy,A,X,88,3.0,5.0,0
+RB-0107,Cople Ranger,A,X,28,2.0,3.0,0
+RB-0108,Aceite de transmision Aveo,B,Y,6,1.0,2.0,0
+RB-0109,Cilindro maestro Pointer,C,Y,1,1.0,2.0,1
+RB-0110,Balatas delanteras Civic,D,-,12,0.0,0.0,0
+RB-0111,Cople Sentra,D,-,15,0.0,0.0,0
+RB-0112,Banda de distribucion Aveo,A,X,36,2.0,3.0,0
+RB-0113,Aceite 20W50 Chevy,C,Z,1,1.0,2.0,1
+RB-0114,Banda de distribucion Jetta,B,Y,2,1.0,2.0,0
+RB-0115,Kit de clutch Tsuru,A,Y,10,1.0,2.0,0
+RB-0116,Amortiguador delantero Jetta,A,Y,1,1.0,2.0,1
+RB-0117,Filtro de cabina Ranger,C,Z,2,1.0,2.0,0
+RB-0118,Flecha homocinetica Tsuru,D,-,5,0.0,0.0,0
+RB-0119,Amortiguador trasero Chevy,D,-,6,0.0,0.0,0
+RB-0120,Balero de clutch Civic,D,-,4,0.0,0.0,0
+RB-0121,Filtro de aire Pointer,C,Z,2,1.0,2.0,0
+RB-0122,Balatas delanteras Corolla,D,-,4,0.0,0.0,0
+RB-0123,Cilindro maestro Tsuru,A,X,36,2.0,4.0,0
+RB-0124,Flecha homocinetica Pointer,C,Z,1,1.0,2.0,1
+RB-0125,Cables de bujia Chevy,D,-,15,0.0,0.0,0
+RB-0126,Amortiguador trasero Ranger,A,X,15,1.0,2.0,0
+RB-0127,Aceite 5W30 Ranger,A,X,16,2.0,4.0,0
+RB-0128,Aceite de transmision Sentra,A,X,48,2.0,3.0,0
+RB-0129,Resorte Pointer,B,Z,2,1.0,2.0,0
+RB-0130,Faro delantero Ranger,C,Z,1,1.0,2.0,1
+RB-0131,Resorte Corolla,C,Z,3,1.0,2.0,0
+RB-0132,Balero de clutch Pointer,B,Y,7,1.0,2.0,0
+RB-0133,Alternador Sentra,D,-,11,0.0,0.0,0
+RB-0134,Filtro de aire Jetta,C,Z,4,1.0,2.0,0
+RB-0135,Aceite de transmision Jetta,B,X,15,1.0,2.0,0
+RB-0136,Mangueras de freno Sentra,D,-,9,0.0,0.0,0
+RB-0137,Cuarto de direccionales Jetta,A,X,16,2.0,3.0,0
+RB-0138,Filtro de gasolina Corolla,C,Z,1,1.0,2.0,1
+RB-0139,Faro delantero Sentra,B,Y,2,1.0,2.0,0
+RB-0140,Disco de freno Jetta,C,Z,1,1.0,2.0,1
+RB-0141,Cuarto de direccionales Civic,D,-,6,0.0,0.0,0
+RB-0142,Marcha Sentra,D,-,5,0.0,0.0,0
+RB-0143,Junta de cabeza Chevy,A,X,39,2.0,3.0,0
+RB-0144,Anticongelante Jetta,C,Y,3,1.0,2.0,0
+RB-0145,Anticongelante Chevy,D,-,5,0.0,0.0,0
+RB-0146,Aceite 5W30 Chevy,A,X,17,3.0,4.0,0
+RB-0147,Terminal de direccion Corolla,C,Z,2,1.0,2.0,0
+RB-0148,Calavera Sentra,C,Z,1,1.0,2.0,1
+RB-0149,Rotula Pointer,C,Y,3,1.0,2.0,0
+RB-0150,Balatas traseras Tsuru,C,Y,9,1.0,2.0,0
+RB-0151,Anticongelante Sentra,A,X,123,4.0,14.0,0
+RB-0152,Cuarto de direccionales Aveo,C,Z,1,1.0,2.0,1
+RB-0153,Amortiguador trasero Aveo,A,Y,0,1.0,2.0,2
+RB-0154,Espejo lateral Chevy,C,Z,2,1.0,2.0,0
+RB-0155,Bobina de ignicion Jetta,A,Y,5,2.0,3.0,0
+RB-0156,Balatas delanteras Chevy,D,-,7,0.0,0.0,0
+RB-0157,Marcha Aveo,A,X,12,2.0,3.0,0
+RB-0158,Amortiguador delantero Pointer,A,X,38,2.0,4.0,0
+RB-0159,Rotula Chevy,D,-,7,0.0,0.0,0
+RB-0160,Aceite 20W50 Jetta,C,Z,1,1.0,2.0,1

@@ -1,0 +1,6 @@
+=== MOTOR DE MURO DE PAGO DINÁMICO: EL HERALDO METROPOLITANO ===
+
+Decisiones del Paywall Dinámico en Tiempo Real:
+[Lector_Casual_Facebook] Propensión de Pago: 0.0% -> ACCESO LIBRE: Fomentar consumo sin fricción para construir hábito
+[Lector_Frecuente_Politica] Propensión de Pago: 100.0% -> BLOQUEO HARD PAYWALL: Desplegar oferta anual con descuento corporativo
+[Lector_Ejecutivo_Financiero] Propensión de Pago: 100.0% -> BLOQUEO HARD PAYWALL: Desplegar oferta anual con descuento corporativo

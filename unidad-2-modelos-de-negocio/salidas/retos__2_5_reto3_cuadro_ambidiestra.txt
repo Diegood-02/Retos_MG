@@ -1,0 +1,26 @@
+=== CUADRO DE MANDO AMBIDIESTRO: FABRICA DE SOFTWARE vs LABORATORIO DE IA GENERATIVA ===
+
+METRICAS CONTABLES (12 meses, MXN):
+                  Fabrica (explotacion)  Laboratorio IA (exploracion)
+Ingresos_anuales             21813087.8                     1361439.8
+EBITDA                        6237843.5                    -3738696.2
+Margen_EBITDA_%                    28.6                        -274.6
+ROI_%                              40.0                         -73.3
+
+METRICAS DE APRENDIZAJE DEL LABORATORIO:
+Experimentos_lanzados        14.0
+Hipotesis_validadas           8.0
+Tasa_validacion_%            57.1
+Retencion_pilotos_%          71.0
+MRR_actual               200233.3
+Burn_mensual             240538.6
+Pista_de_caja_meses          10.0
+
+--- Esquema de evaluacion aplicado al laboratorio: CONTABLE ---
+[ALERTA CRITICA] Evaluacion contable PREMATURA: el laboratorio tiene 9 meses (< 24) y se mide con ROI/EBITDA (-73% / $-3,738,696). Riesgo de cancelacion injustificada por no cumplir metricas de una unidad madura.
+[ALERTA] Metricas de aprendizaje favorables (validacion 57%, pista de caja 10.0 meses) contradicen la lectura contable: se podria matar una apuesta viable.
+
+--- Esquema de evaluacion aplicado al laboratorio: DUAL ---
+[OK] El laboratorio se evalua con metricas de aprendizaje y su pista de caja es suficiente.
+
+Conclusion: gobernar con METRICAS DUALES (ROI/EBITDA para la fabrica; aprendizaje validado para el laboratorio).

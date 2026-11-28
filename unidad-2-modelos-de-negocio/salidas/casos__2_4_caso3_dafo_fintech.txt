@@ -1,0 +1,7 @@
+=== MODELADO DE SENSIBILIDAD ESTRATÉGICA ANTE TASAS DE BANXICO ===
+Tasa_Banxico_Pct Fondeo_Retail_Antiguo_MXN Ingreso_Modelo_Antiguo_MXN Fondeo_Total_Nuevo_MXN Ingreso_Modelo_Nuevo_MXN Resiliencia
+           4.50%                    $93.8M                     $3.28M                $133.1M                   $5.71M  SOSTENIBLE
+           7.00%                    $62.5M                     $2.19M                $123.8M                   $5.38M  SOSTENIBLE
+           9.50%                    $31.3M                     $1.09M                $114.4M                   $5.05M  VULNERABLE
+          11.25%                    $15.0M                     $0.53M                $109.5M                   $4.88M  VULNERABLE
+          13.00%                    $15.0M                     $0.53M                $109.5M                   $4.88M  VULNERABLE

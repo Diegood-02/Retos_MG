@@ -1,0 +1,35 @@
+=== UNIT ECONOMICS DEL CLIENTE TALLER: REPARTOS BELLOS ===
+(SUPUESTOS DE TRABAJO: el negocio no lleva registros; reemplazar con datos reales)
+
+                     Contribucion_mensual      LTV     CAC  LTV/CAC  Payback_meses  Vida_media_meses
+As-Is (sin sistema)                1800.0  40000.0  6000.0      6.7            3.3              22.0
+To-Be (con TI)                     2310.0  77000.0  4500.0     17.1            1.9              33.0
+
+El LTV del taller pasa de $40,000 a $77,000 MXN (1.9x) y el ratio LTV/CAC de 6.7x a 17.1x.
+Lectura: el ratio es alto porque adquirir un taller cuesta poco; el valor del sistema esta en RETENER (churn) y en servir mas barato.
+Con 6 talleres, retener un taller mas por un anio equivale a ~$27,720 MXN de contribucion.
+
+=== INVERSION DEL PROYECTO DE TI (una sola vez) ===
+Base de datos de inventario y catalogo digital               $25,000
+Sitio web con catalogo y pedidos                             $15,000
+Equipo (PC/tablet y lector de codigos de barras)             $15,000
+Asistente de busqueda local (IA) - equipo y configuracion    $12,000
+Capacitacion y carga inicial de inventario                    $5,000
+TOTAL inversion: $72,000 MXN | Costo mensual de operacion: $1,800 MXN
+
+Beneficios mensuales (escenario base):
+Menos merma por compras de baja rotacion                          $3,000
+Ventas incrementales por disponibilidad (+8% sobre ~$135k/mes)    $2,900
+Ahorro en ruta de reparto (-18% de km y tiempo)                   $1,100
+Menos tiempo de busqueda en mostrador                             $1,200
+TOTAL beneficios: $8,200 MXN/mes
+
+=== RETORNO DE LA INVERSION (36 meses, tasa 1.5% mensual) ===
+                                     Beneficio_neto_mensual  Payback_meses   VAN_36m  ROI_36m_%
+Conservador (60% de los beneficios)                  3120.0           11.9   49301.0      105.0
+Base (100%)                                          6400.0            5.8  140028.0      269.0
+Optimista (130%)                                     8860.0            4.2  208074.0      392.0
+
+=== FASE 2 (sensores y luces LED por ubicacion) ===
+Inversion $22,000 MXN | Beneficio $1,800/mes | Payback 12.2 meses | VAN 36m $27,789
+Recomendacion: aprobar la Fase 1 ya (se paga sola); la Fase 2 solo cuando la captura de datos de 3-6 meses confirme el volumen.

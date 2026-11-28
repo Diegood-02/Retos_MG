@@ -1,0 +1,36 @@
+=== BASE DE DATOS DE INVENTARIO: REPARTOS BELLOS (DATOS SIMULADOS) ===
+Archivo: repartos_bellos.db | Tablas: proveedores, productos, clientes, ventas, movimientos
+
+  proveedores       4 registros
+  productos       160 registros
+  clientes          7 registros
+  ventas         4424 registros
+  movimientos       0 registros
+
+--- Q1. Resumen de inventario ---
+ skus  unidades  valor_a_costo_mxn
+  160      1552           309010.0
+
+--- Q2. Stock sin ninguna venta en 12 meses (stock muerto) ---
+ skus_sin_venta  unidades  valor_inmovilizado_mxn  pct_del_inventario
+             44       391                 87305.0                28.3
+
+--- Q3. Top 10 productos por ingreso de los ultimos 12 meses ---
+    sku                        nombre ubicacion  unidades  ingreso_mxn
+RB-0080       Cables de bujia Pointer  PB-E4-N4       458     176289.0
+RB-0063     Flecha homocinetica Chevy  PD-E3-N4       263     144090.0
+RB-0107                  Cople Ranger  PD-E3-N2       129      75856.0
+RB-0027              Termostato Civic  PB-E1-N2       276      75607.0
+RB-0071    Filtro de gasolina Pointer  PC-E4-N2       441      70384.0
+RB-0128  Aceite de transmision Sentra  PC-E5-N3       175      64748.0
+RB-0123        Cilindro maestro Tsuru  PA-E2-N1       168      61108.0
+RB-0087         Balero de clutch Aveo  PD-E3-N1       110      50897.0
+RB-0151         Anticongelante Sentra  PC-E2-N2       471      44952.0
+RB-0055 Amortiguador delantero Sentra  PA-E4-N1        90      41938.0
+
+--- Q4. Ventas por tipo de cliente ---
+   tipo  operaciones  unidades  ingreso_mxn
+PUBLICO         1684      2401     615859.0
+ TALLER         2740      3874    1011472.0
+
+Nota: datos simulados. El valor del analisis es mostrar que, con captura real, el negocio puede responder estas 4 preguntas hoy imposibles.

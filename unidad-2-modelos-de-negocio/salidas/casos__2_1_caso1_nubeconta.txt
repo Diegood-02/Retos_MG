@@ -1,0 +1,21 @@
+--- DIAGNÓSTICO FINANCIERO DEL MODELO DE NEGOCIO ---
+Modelo Antiguo: {'LTV_USD': 102.22, 'CAC_USD': 266.67, 'Ratio_LTV_CAC': 0.38, 'Payback_Meses': 40.1, 'Salud_Modelo': 'EN RIESGO CRITICO (< 3.0x)'}
+Modelo Nuevo Rediseñado: {'LTV_USD': 1504.63, 'CAC_USD': 177.78, 'Ratio_LTV_CAC': 8.46, 'Payback_Meses': 6.6, 'Salud_Modelo': 'SALUDABLE (>= 3.0x)'}
+
+=== MODELO IA: PREDICCIÓN DE ABANDONO (CHURN) PARA NUBECONTA MX ===
+
+Reporte de Rendimiento del Modelo de Detección de Riesgo:
+                    precision    recall  f1-score   support
+
+          Retenido       0.98      0.99      0.98       226
+En Riesgo de Churn       0.87      0.83      0.85        24
+
+          accuracy                           0.97       250
+         macro avg       0.93      0.91      0.92       250
+      weighted avg       0.97      0.97      0.97       250
+
+Variables que más alertan la pérdida de clientes:
+ - dias_inactivo: 69.3%
+ - facturas_mes: 16.8%
+ - logins_semanales: 8.9%
+ - tickets_soporte: 5.1%

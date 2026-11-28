@@ -1,0 +1,19 @@
+=== CINCO FUERZAS DE PORTER (SaaS EN MEXICO): ANALISIS CUANTITATIVO ===
+                             Fuerza Peso  Reactivos  Intensidad_1a10 Nivel  Aporte_ponderado
+       Rivalidad entre competidores  25%          4             6.75 MEDIA              1.69
+        Amenaza de nuevos entrantes  20%          4             6.50 MEDIA              1.30
+              Amenaza de sustitutos  15%          3             6.33 MEDIA              0.95
+   Poder de negociacion de clientes  20%          4             7.00  ALTA              1.40
+Poder de negociacion de proveedores  20%          4             6.50 MEDIA              1.30
+
+Intensidad competitiva global: 6.64 / 10
+INDICE DE ATRACTIVIDAD ESTRUCTURAL (IAE): 37.4 / 100 -> Industria POCO ATRACTIVA
+
+--- RECOMENDACIONES DIRECTIVAS AUTOMATIZADAS ---
+[ALTA] Poder de negociacion de clientes (7.0): Subir costos de cambio: integraciones, historial de datos y capacitacion.
+[MEDIA] Rivalidad entre competidores (6.75): Evitar la guerra de precios: nicho vertical, bundles y contratos anuales.
+[MEDIA] Amenaza de nuevos entrantes (6.5): Construir barreras: integraciones propias, datos del cliente y marca local.
+[MEDIA] Poder de negociacion de proveedores (6.5): Arquitectura portable (contenedores) y compromiso de nube con descuento.
+[MEDIA] Amenaza de sustitutos (6.33): Demostrar valor frente a la hoja de calculo: ROI medible y onboarding guiado.
+
+Calificaciones de ejemplo; sustituir por las del caso real.

@@ -1,0 +1,6 @@
+=== CUADRO DE MANDO INTEGRAL AMBIDIESTRO: FARMARED MX ===
+                   Unidad_Organizacional                          Propósito_Estratégico Ingresos_Mensuales_MXN Utilidad_Neta_Mes_MXN                   Métrica_Clave_Gobierno              Salud_Estratégica
+Brazo de Explotación (Farmacias Físicas) Maximizar flujo de caja y eficiencia operativa         $53,200,000.00         $4,522,000.00 Margen Neto: 8.5% | Control Presupuestal MADURO (GENERADOR DE EFECTIVO)
+    Brazo de Exploración (Salud Digital) Capturar el mercado futuro de salud recurrente         $15,725,000.00         $3,804,500.00             LTV/CAC: 19.8x | Churn: 1.5% CRECIMIENTO EXPONENCIAL VIABLE
+
+Flujo de Caja Total Consolidado al Mes: $8,326,500.00 MXN

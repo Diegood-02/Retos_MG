@@ -1,0 +1,11 @@
+=== MOTOR DE RECOMENDACIÓN LARGA COLA: IPN-CONNECT ===
+Historial del usuario [Alumno_UPIICSA_1]:
+Calculo_James       5
+Fisica_Sears        4
+Compiladores_Aho    5
+Cripto_Kaufman      4
+Name: Alumno_UPIICSA_1, dtype: int64
+
+Recomendaciones de Nicho (Larga Cola) generadas por IA:
+ -> Título: Sistemas_Silber | Relevancia Estimada: 4.685/5.0
+ -> Título: Logica_Smullyan | Relevancia Estimada: 4.458/5.0

@@ -1,0 +1,5 @@
+=== MODELADO DE TRANSFORMACIÓN ESTRATÉGICA: LEXITECH MX ===
+                                  Escenario  Ingresos_Totales_MXN  Costos_Operativos_MXN  Utilidad_Neta_MXN Margen_Neto_Pct     Estatus_Estratégico
+                Modelo Tradicional (Pre-IA)             2700000.0              2250000.0           450000.0           16.7% VULNERABLE A SUSTITUTOS
+            Guerra de Precios (Océano Rojo)              900000.0              2250000.0         -1350000.0         -150.0%       QUIEBRA INMINENTE
+Certificación Jurídica con IA (Océano Azul)             3375000.0              1206500.0          2168500.0           64.3%   RENTABLE Y SOSTENIBLE

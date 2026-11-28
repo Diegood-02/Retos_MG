@@ -1,0 +1,8 @@
+=== CERTIFICANDO LOTE DE EXPORTACIÓN: HUERTO [HUE-URUAPAN-89] ===
+Lote Validado Exitosamente.
+Cajas Certificadas: 1,500 cajas de 20 kg (Total: 30,000 kg)
+Tarifa Cobrada por Smart Contract (AvoTrace): $120.00 USD
+Hash Criptográfico Inmutable: fda0632becd9dd089884b29c7651e52d16c00d0650ff58489c0258c690d7825a
+
+=== CERTIFICANDO LOTE DE EXPORTACIÓN: HUERTO [HUE-RESERVA-02] ===
+[ALERTA AMBIENTAL] Huerto ubicado en polígono de deforestación ilegal. RECHAZADO.

@@ -1,0 +1,6 @@
+=== MOTOR DE SCORING ALTERNATIVO: CUNAH FINANZAS ===
+
+Evaluación en Tiempo Real de Microcrédito Alternativo:
+[Sra. Maria_Puebla] Score Alternativo: 849 pts (Prob: 100.0%) -> CRÉDITO AUTORIZADO ($3,500 MXN)
+[Joven_Ana_Nezahualcoyotl] Score Alternativo: 0 pts (Prob: 0.0%) -> CRÉDITO EN CAPACITACIÓN PREVENTIVA
+[Sra. Carmen_Iztapalapa] Score Alternativo: 849 pts (Prob: 100.0%) -> CRÉDITO AUTORIZADO ($3,500 MXN)
