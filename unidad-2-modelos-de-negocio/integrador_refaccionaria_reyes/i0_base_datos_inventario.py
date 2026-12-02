@@ -23,26 +23,26 @@ SEMILLA = 42
 
 CATALOGO = {
     "Frenos": ["Balatas delanteras", "Balatas traseras", "Disco de freno", "Cilindro maestro", "Mangueras de freno"],
-    "Suspension": ["Amortiguador delantero", "Amortiguador trasero", "Rotula", "Terminal de direccion", "Resorte"],
-    "Motor": ["Banda de distribucion", "Bomba de agua", "Junta de cabeza", "Bujias", "Termostato"],
-    "Electrico": ["Bateria", "Alternador", "Marcha", "Cables de bujia", "Bobina de ignicion"],
+    "Suspensión": ["Amortiguador delantero", "Amortiguador trasero", "Rótula", "Terminal de dirección", "Resorte"],
+    "Motor": ["Banda de distribución", "Bomba de agua", "Junta de cabeza", "Bujías", "Termostato"],
+    "Eléctrico": ["Batería", "Alternador", "Marcha", "Cables de bujía", "Bobina de ignición"],
     "Filtros": ["Filtro de aceite", "Filtro de aire", "Filtro de gasolina", "Filtro de cabina"],
-    "Lubricantes": ["Aceite 20W50", "Aceite 5W30", "Anticongelante", "Aceite de transmision"],
-    "Transmision": ["Kit de clutch", "Balero de clutch", "Flecha homocinetica", "Cople"],
-    "Carroceria": ["Faro delantero", "Calavera", "Espejo lateral", "Cuarto de direccionales"],
+    "Lubricantes": ["Aceite 20W50", "Aceite 5W30", "Anticongelante", "Aceite de transmisión"],
+    "Transmisión": ["Kit de clutch", "Balero de clutch", "Flecha homocinética", "Cople"],
+    "Carrocería": ["Faro delantero", "Calavera", "Espejo lateral", "Cuarto de direccionales"],
 }
-PASILLO = {"Frenos": "A", "Suspension": "A", "Motor": "B", "Electrico": "B", "Filtros": "C",
-           "Lubricantes": "C", "Transmision": "D", "Carroceria": "D"}
+PASILLO = {"Frenos": "A", "Suspensión": "A", "Motor": "B", "Eléctrico": "B", "Filtros": "C",
+           "Lubricantes": "C", "Transmisión": "D", "Carrocería": "D"}
 VEHICULOS = [("Nissan", "Tsuru", 1992, 2017), ("Nissan", "Sentra", 2000, 2016), ("Volkswagen", "Jetta", 1999, 2014),
              ("Volkswagen", "Pointer", 2000, 2009), ("Chevrolet", "Chevy", 1994, 2012), ("Chevrolet", "Aveo", 2004, 2017),
              ("Ford", "Ranger", 1998, 2012), ("Toyota", "Corolla", 1998, 2013), ("Honda", "Civic", 1996, 2012)]
 # SKU que siempre existen (para las busquedas de demostracion)
-SKU_DEMO = [("Frenos", "Balatas delanteras", "Tsuru"), ("Suspension", "Amortiguador trasero", "Jetta"),
-            ("Filtros", "Filtro de aceite", "Chevy"), ("Electrico", "Bateria", "Ranger"),
+SKU_DEMO = [("Frenos", "Balatas delanteras", "Tsuru"), ("Suspensión", "Amortiguador trasero", "Jetta"),
+            ("Filtros", "Filtro de aceite", "Chevy"), ("Eléctrico", "Batería", "Ranger"),
             ("Motor", "Bomba de agua", "Sentra")]
 
-RANGO_COSTO = {"Frenos": (70, 280), "Suspension": (100, 520), "Motor": (70, 500), "Electrico": (90, 700),
-               "Filtros": (35, 170), "Lubricantes": (60, 300), "Transmision": (120, 800), "Carroceria": (80, 450)}
+RANGO_COSTO = {"Frenos": (70, 280), "Suspensión": (100, 520), "Motor": (70, 500), "Eléctrico": (90, 700),
+               "Filtros": (35, 170), "Lubricantes": (60, 300), "Transmisión": (120, 800), "Carrocería": (80, 450)}
 
 ESQUEMA = """
 CREATE TABLE proveedores (id_proveedor INTEGER PRIMARY KEY, nombre TEXT NOT NULL, lead_time_dias INTEGER NOT NULL);
@@ -65,7 +65,7 @@ def generar_datos():
     rng = np.random.default_rng(SEMILLA)
     proveedores = pd.DataFrame({"id_proveedor": [1, 2, 3, 4],
                                 "nombre": ["Distribuidora Central (sim.)", "Refacciones del Valle (sim.)",
-                                           "Importadora Norte (sim.)", "Frenos y Suspension MX (sim.)"],
+                                           "Importadora Norte (sim.)", "Frenos y Suspensión MX (sim.)"],
                                 "lead_time_dias": [2, 3, 7, 4]})
     # combinaciones parte-vehiculo: primero las de demostracion, luego aleatorias
     combos = []
