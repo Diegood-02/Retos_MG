@@ -8,6 +8,10 @@ que el negocio ya tiene mas un equipo local de IA sin tarjeta grafica) con tres 
 
 Principio de diseno: reestructurar con lo que el negocio ya tiene y NO sobreinvertir.
 
+FORMALIZACION: el negocio opera hoy de manera informal (dato por confirmar con el dueno). La Fase 1 NO
+incluye costos fiscales: impuestos, contador y facturacion dependen de si se formaliza y de su regimen,
+y se evaluan aparte con un contador.
+
 IMPORTANTE: Refaccionaria Reyes no lleva registros de ventas, entradas, egresos ni merma. TODAS las
 cifras de abajo son SUPUESTOS DE TRABAJO, para ser reemplazados con cotizaciones y datos reales tras
 30-60 dias de captura en el sistema. Lo que SI es real: 3 personas, 6 talleres atendidos y reparto en
@@ -29,8 +33,7 @@ INVERSION_FASE1 = {                                   # MXN, una sola vez (COTIZ
     "Lector de codigos de barras e impresora de tickets": 4000.0,
     "Capacitacion del personal (3 personas)": 3000.0,
 }
-COSTO_MENSUAL = {"Internet y energia del equipo": 700.0, "Mantenimiento y soporte": 500.0,
-                 "PAC para facturacion CFDI (cotizar; guias lo ubican desde ~$300/mes)": 300.0}
+COSTO_MENSUAL = {"Internet y energia del equipo": 700.0, "Mantenimiento y soporte": 500.0}
 BENEFICIO_BASE = {                                    # MXN por mes (escenario base)
     "Menos merma por compras de baja rotacion": 3000.0,
     "Ventas incrementales por disponibilidad (+8% sobre ~$135k/mes)": 2900.0,
@@ -83,6 +86,7 @@ if __name__ == "__main__":
     print("\nCosto mensual de operacion:")
     print(pd.Series(COSTO_MENSUAL).map("${:,.0f}".format).to_string())
     print(f"TOTAL: ${costo:,.0f} MXN/mes")
+    print("Costos fiscales (impuestos, contador, facturacion): NO modelados; dependen de si el negocio se formaliza y de su regimen.")
     print("\nBeneficios mensuales (escenario base):")
     print(pd.Series(BENEFICIO_BASE).map("${:,.0f}".format).to_string())
     print(f"TOTAL beneficios: ${ben:,.0f} MXN/mes")

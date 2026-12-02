@@ -9,7 +9,9 @@ modulo agrega, sobre la misma base de datos de inventario:
   - estado_resultados: ingresos, costo de ventas, compras, gastos y utilidad del periodo;
   - exportar_para_factura: deja los datos listos para facturar.
 
-IMPORTANTE (facturacion): la nota de venta NO es una factura. La factura electronica es el CFDI 4.0: un XML
+IMPORTANTE (facturacion): la nota de venta NO es una factura. Mientras el negocio no este inscrito en el
+SAT tampoco puede emitir CFDI; la nota es entonces un control INTERNO y un comprobante de compra no fiscal,
+y la exportacion para factura queda lista para cuando se formalice. La factura electronica es el CFDI 4.0: un XML
 que debe ser timbrado por un PAC (Proveedor Autorizado de Certificacion) con el certificado de sello digital
 del contribuyente; el PDF es solo su representacion. Este script no timbra. Para el volumen de un negocio
 chico hay dos caminos: el servicio gratuito del SAT (para bajos volumenes) o un PAC con API (de pago). Los
@@ -151,7 +153,8 @@ def generar_recibo_pdf(con, folio, ruta):
 
     linea("REFACCIONARIA REYES", "B", 12, "C", 6)
     linea(DOMICILIO, "", 7, "C", multi=True)
-    linea(f"RFC: {RFC_NEGOCIO}", "", 7, "C")
+    if not RFC_NEGOCIO.startswith("("):                  # solo si el negocio ya tiene RFC
+        linea(f"RFC: {RFC_NEGOCIO}", "", 7, "C")
     linea("-" * 44, "", 7, "C", 3)
     linea(f"NOTA DE VENTA   Folio: {folio:06d}", "B", 9)
     linea(f"Fecha: {fecha}")
@@ -217,7 +220,7 @@ def main_demo():
     pdf = generar_recibo_pdf(con, f1, f"recibo_{f1:06d}.pdf")
     print(f"   Recibo generado: {pdf}\n")
 
-    print("4) Datos para facturar el folio", f"{f1:06d}", "(NO es un CFDI; falta timbrarlo con un PAC o con el servicio del SAT):")
+    print("4) Datos para facturar el folio", f"{f1:06d}", "(NO es un CFDI; solo aplica cuando el negocio este inscrito en el SAT y se timbre con un PAC o con el servicio del SAT):")
     datos = exportar_para_factura(con, f1)
     print(json.dumps({k: datos[k] for k in ("receptor", "subtotal", "iva", "total", "metodo_pago", "forma_pago_sat", "faltantes", "listo_para_timbrar")}, indent=2, ensure_ascii=False))
 
