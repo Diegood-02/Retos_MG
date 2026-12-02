@@ -1,14 +1,32 @@
-=== PLANEACION DE RUTA DE REPARTO: REFACCIONARIA REYES (DATOS SIMULADOS) ===
-Base: Local Refaccionaria Reyes (aprox.) | Talleres: 6 | Combinaciones evaluadas: 720
+=== PLANEACION DE RUTA DE REPARTO EN BICICLETA: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+Salida 09:30 | bicicleta 13 km/h | carga maxima 20 kg | radio 3 km
+  ! Taller 5 (sim.) esta a 3.2 km (fuera del radio en bici): lo entrega quien surta.
+Pedidos en bicicleta: 5 | Combinaciones evaluadas: 120
 
-Orden de llegada (actual): Local -> T3 -> T6 -> T1 -> T4 -> T2 -> T5 -> Local
-    29.5 km | 125 min | combustible $72.36 MXN
+Orden de llegada de los pedidos (actual)
+  Viaje 1 (12 kg): Local -> T3 -> Local
+  Viaje 2 (17 kg): Local -> T6 -> T1 -> Local
+  Viaje 3 (11 kg): Local -> T4 -> T2 -> Local
+    T3: llega 09:45 (prometido 10:05) A TIEMPO
+    T6: llega 10:15 (prometido 10:25) A TIEMPO
+    T1: llega 10:35 (prometido 10:15) TARDE 21 min
+    T4: llega 11:03 (prometido 11:00) TARDE 3 min
+    T2: llega 11:21 (prometido 10:50) TARDE 31 min
+  Total: 18.7 km | regresa al local a las 11:36 | entregas tarde: 3 (55 min en total)
 
-Ruta optimizada: Local -> T3 -> T1 -> T5 -> T2 -> T6 -> T4 -> Local
-    18.6 km | 92 min | combustible $45.55 MXN
+Ruta optimizada
+  Viaje 1 (20 kg): Local -> T1 -> T3 -> Local
+  Viaje 2 (20 kg): Local -> T6 -> T2 -> T4 -> Local
+    T1: llega 09:43 (prometido 10:15) A TIEMPO
+    T3: llega 10:00 (prometido 10:05) A TIEMPO
+    T6: llega 10:30 (prometido 10:25) TARDE 5 min
+    T2: llega 10:41 (prometido 10:50) A TIEMPO
+    T4: llega 10:59 (prometido 11:00) A TIEMPO
+  Total: 14.8 km | regresa al local a las 11:13 | entregas tarde: 1 (5 min en total)
 
-AHORRO POR SALIDA: 10.9 km (37%) | 33 min | $26.82 MXN
-AHORRO ANUAL (300 salidas): 3,284 km | 164 horas | $8,045 MXN
+AHORRO POR SALIDA: 3.9 km (21%) y 2 entregas tarde menos
+AHORRO ANUAL (300 salidas): 1,162 km de pedaleo evitados
+Recomendacion: aun con la mejor ruta hay 1 entrega(s) tarde; salir 5 min antes o avisar al taller su hora real.
 
 Grafica guardada en: ruta_reparto_optimizada.png
-Fase futura: la IA recalcula la ruta en vivo con los pedidos del dia, ventanas de entrega y trafico.
+Fase futura: el agente de IA llama a esta herramienta con los pedidos del dia; el codigo calcula horas y rutas, no el modelo.

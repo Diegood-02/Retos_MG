@@ -22,16 +22,16 @@ SKU sin rotacion: 44 de 160 (28%) | Unidades: 391
 Capital inmovilizado a costo: $87,305 MXN (28.3% del inventario)
 Si se liquida recuperando 40% del costo: se libera $34,922 MXN y se pierde $52,383 MXN
 
---- Politica de reposicion: 10 SKU de clase A/B con mayor necesidad de pedido ---
+--- Politica de reposicion: 8 SKU de clase A/B por debajo de su punto de reorden (se muestran hasta 10) ---
                                nombre ABC XYZ  stock  stock_seguridad  punto_reorden  pedir  lead_time_dias
 sku                                                                                                        
-RB-0078   Banda de distribucion Civic   A   X      1              3.0            6.0      5               7
-RB-0071    Filtro de gasolina Pointer   A   X      2              3.0            6.0      4               2
-RB-0076      Filtro de cabina Corolla   B   X      0              1.0            2.0      2               2
-RB-0004                Bateria Ranger   B   X      0              1.0            2.0      2               2
-RB-0153     Amortiguador trasero Aveo   A   Y      0              1.0            2.0      2               2
-RB-0009                Marcha Pointer   B   Y      1              1.0            2.0      1               4
-RB-0048          Faro delantero Chevy   B   Y      1              1.0            2.0      1               7
-RB-0116  Amortiguador delantero Jetta   A   Y      1              1.0            2.0      1               4
+RR-0078   Banda de distribución Civic   A   X      1              3.0            6.0      5               7
+RR-0071    Filtro de gasolina Pointer   A   X      2              3.0            6.0      4               2
+RR-0004                Batería Ranger   B   X      0              1.0            2.0      2               2
+RR-0076      Filtro de cabina Corolla   B   X      0              1.0            2.0      2               2
+RR-0153     Amortiguador trasero Aveo   A   Y      0              1.0            2.0      2               2
+RR-0009                Marcha Pointer   B   Y      1              1.0            2.0      1               4
+RR-0048          Faro delantero Chevy   B   Y      1              1.0            2.0      1               7
+RR-0116  Amortiguador delantero Jetta   A   Y      1              1.0            2.0      1               4
 
 Politica: NO recomprar clase D; reponer A/B al llegar al punto de reorden. CSV: reposicion_sugerida.csv (160 SKU)

@@ -2,7 +2,7 @@
 Lote Validado Exitosamente.
 Cajas Certificadas: 1,500 cajas de 20 kg (Total: 30,000 kg)
 Tarifa Cobrada por Smart Contract (AvoTrace): $120.00 USD
-Hash Criptográfico Inmutable: fda0632becd9dd089884b29c7651e52d16c00d0650ff58489c0258c690d7825a
+Hash Criptográfico Inmutable: eefa455f4fc4707f0781a4307ffd2cd7e930be6aea88a5e0a1902185f5ea9cac
 
 === CERTIFICANDO LOTE DE EXPORTACIÓN: HUERTO [HUE-RESERVA-02] ===
 [ALERTA AMBIENTAL] Huerto ubicado en polígono de deforestación ilegal. RECHAZADO.

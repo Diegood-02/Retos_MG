@@ -1,0 +1,41 @@
+=== CONTROL DE VENTAS, COMPRAS, GASTOS Y RECIBOS: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+(la demostracion trabaja sobre una copia; la base principal no se modifica)
+
+1) Intento de venta sin existencias:
+   VENTA RECHAZADA: Batería Ranger (RR-0004): hay 0 y se piden 1
+
+2) Compra al proveedor: 6 pzas de RR-0004 por $942.90 (egreso registrado, stock actualizado).
+
+3) Ventas registradas: folio 000001 por $453.41 (taller, pide factura) y folio 000002 por $96.06 (mostrador).
+   Recibo generado: recibo_000001.pdf
+
+4) Datos para facturar el folio 000001 (NO es un CFDI; solo aplica cuando el negocio este inscrito en el SAT y se timbre con un PAC o con el servicio del SAT):
+{
+  "receptor": {
+    "rfc": "TUS010101AB1",
+    "nombre_razon_social": "TALLER UNO SIMULADO SA DE CV",
+    "regimen_fiscal": "601",
+    "cp_fiscal": "09000",
+    "uso_cfdi": "G03"
+  },
+  "subtotal": 390.87,
+  "iva": 62.54,
+  "total": 453.41,
+  "metodo_pago": "PUE",
+  "forma_pago_sat": "03",
+  "faltantes": [
+    "rfc_emisor"
+  ],
+  "listo_para_timbrar": false
+}
+
+5) Estado de resultados de noviembre de 2026 (ventas simuladas + operaciones de esta demostracion):
+Ingresos por ventas                           $137,783
+Costo de lo vendido (costo actual)             $97,031
+Utilidad bruta                                 $40,752
+Gastos de operacion                             $9,750
+Utilidad operativa                             $31,002
+Egreso por compras de mercancia                   $943
+Flujo simple (ingresos - compras - gastos)    $127,090
+
+Nota: el costo de lo vendido usa el costo actual del producto (aproximacion).
