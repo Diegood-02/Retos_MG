@@ -1,7 +1,7 @@
 """
-Integrador (Modulo 2.1 - estado deseado / To-Be): base de datos de inventario de Repartos Bellos.
+Integrador (Modulo 2.1 - estado deseado / To-Be): base de datos de inventario de Refaccionaria Reyes.
 
-Repartos Bellos (refaccionaria en Cerro de la Estrella, Iztapalapa) hoy NO registra entradas,
+Refaccionaria Reyes (refaccionaria en Cerro de la Estrella, Iztapalapa) hoy NO registra entradas,
 salidas, ventas ni merma. Este script crea el esquema SQLite que reemplazaria esa falta de control
 y lo llena con DATOS SIMULADOS (semilla fija) para demostrar los analisis posteriores.
 
@@ -9,7 +9,7 @@ TODOS LOS DATOS SON SIMULADOS. Cuando el negocio empiece a capturar sus ventas r
 estas tablas se cargan con datos reales y el resto de los scripts funciona igual.
 
 Uso:  python i0_base_datos_inventario.py
-Crea: repartos_bellos.db (en esta carpeta)
+Crea: refaccionaria_reyes.db (en esta carpeta)
 """
 import sqlite3
 from pathlib import Path
@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DB = Path(__file__).parent / "repartos_bellos.db"
+DB = Path(__file__).parent / "refaccionaria_reyes.db"
 FECHA_CORTE = pd.Timestamp("2026-11-27")           # fecha de corte para antiguedad de ventas
 SEMILLA = 42
 
@@ -94,7 +94,7 @@ def generar_datos():
         stock = int(round(demanda[i] * rng.uniform(0.05, 5))) if vivo[i] else int(rng.integers(2, 16))
         if i < len(SKU_DEMO):
             stock = [14, 6, 25, 0, 3][i]                 # demostracion: la bateria Ranger esta agotada
-        filas.append({"sku": f"RB-{i + 1:04d}", "nombre": f"{parte} {modelo}", "categoria": cat,
+        filas.append({"sku": f"RR-{i + 1:04d}", "nombre": f"{parte} {modelo}", "categoria": cat,
                       "marca_auto": marca, "modelo_auto": modelo, "anio_ini": a0, "anio_fin": a1,
                       "id_proveedor": int(rng.integers(1, 5)), "costo": round(costo, 2), "precio": round(precio, 2),
                       "stock": stock, "stock_min": 0, "ubicacion": f"P{PASILLO[cat]}-E{int(rng.integers(1, 7))}-N{int(rng.integers(1, 5))}"})
@@ -148,7 +148,7 @@ def consultar(sql, con):
 if __name__ == "__main__":
     ruta = crear_base()
     con = sqlite3.connect(ruta)
-    print("=== BASE DE DATOS DE INVENTARIO: REPARTOS BELLOS (DATOS SIMULADOS) ===")
+    print("=== BASE DE DATOS DE INVENTARIO: REFACCIONARIA REYES (DATOS SIMULADOS) ===")
     print(f"Archivo: {ruta.name} | Tablas: proveedores, productos, clientes, ventas, movimientos\n")
     for t in ["proveedores", "productos", "clientes", "ventas", "movimientos"]:
         print(f"  {t:<12} {con.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0]:>6} registros")

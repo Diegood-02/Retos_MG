@@ -1,5 +1,5 @@
 """
-Integrador (Modulo 2.2 - plataforma / To-Be con IA): planeacion de la ruta de reparto de Repartos Bellos.
+Integrador (Modulo 2.2 - plataforma / To-Be con IA): planeacion de la ruta de reparto de Refaccionaria Reyes.
 
 El repartidor atiende 6 talleres desde el local (Cerro de la Estrella, Iztapalapa, cerca del Metro
 Periferico Oriente, Linea 12). Hoy recorre los pedidos en el orden en que llegan; el script calcula la
@@ -21,7 +21,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE = ("Local Repartos Bellos (aprox.)", 19.3200, -99.0725)
+BASE = ("Local Refaccionaria Reyes (aprox.)", 19.3200, -99.0725)
 TALLERES = [("Taller 1 (sim.)", 19.3320, -99.0645), ("Taller 2 (sim.)", 19.3100, -99.0575),
             ("Taller 3 (sim.)", 19.3400, -99.0845), ("Taller 4 (sim.)", 19.3050, -99.0825),
             ("Taller 5 (sim.)", 19.3260, -99.0505), ("Taller 6 (sim.)", 19.2980, -99.0685)]
@@ -73,7 +73,7 @@ def dibujar(actual, optima, ruta="ruta_reparto_optimizada.png"):
         ax.set_xlabel("longitud")
         ax.grid(alpha=0.3)
     ejes[0].set_ylabel("latitud")
-    fig.suptitle("Ruta de reparto: Repartos Bellos (datos simulados)")
+    fig.suptitle("Ruta de reparto: Refaccionaria Reyes (datos simulados)")
     plt.tight_layout()
     plt.savefig(ruta, dpi=150)
     plt.close(fig)
@@ -81,7 +81,7 @@ def dibujar(actual, optima, ruta="ruta_reparto_optimizada.png"):
 
 
 if __name__ == "__main__":
-    print("=== PLANEACION DE RUTA DE REPARTO: REPARTOS BELLOS (DATOS SIMULADOS) ===")
+    print("=== PLANEACION DE RUTA DE REPARTO: REFACCIONARIA REYES (DATOS SIMULADOS) ===")
     print(f"Base: {BASE[0]} | Talleres: {len(TALLERES)} | Combinaciones evaluadas: {math.factorial(len(TALLERES))}\n")
     actual = resumen("Orden de llegada (actual)", ORDEN_ACTUAL)
     mejor = min((resumen("Ruta optimizada", list(o)) for o in itertools.permutations(range(len(TALLERES)))), key=lambda r: r["km"])

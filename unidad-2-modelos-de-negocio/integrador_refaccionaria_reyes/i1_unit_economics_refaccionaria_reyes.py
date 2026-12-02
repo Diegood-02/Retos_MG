@@ -1,16 +1,16 @@
 """
-Integrador (Modulo 2.1 - formula de rentabilidad y Unit Economics): Repartos Bellos.
+Integrador (Modulo 2.1 - formula de rentabilidad y Unit Economics): Refaccionaria Reyes.
 
 Calcula (a) LTV, CAC, ratio LTV/CAC y Payback de un cliente TALLER en el modelo actual (As-Is)
 frente al modelo con TI (To-Be), y (b) el retorno de la inversion en el proyecto de TI
 (base de datos + catalogo digital + sitio web + asistente de busqueda local) con tres escenarios.
 
-IMPORTANTE: Repartos Bellos no lleva registros de ventas, entradas ni merma. TODAS las cifras de
+IMPORTANTE: Refaccionaria Reyes no lleva registros de ventas, entradas ni merma. TODAS las cifras de
 abajo son SUPUESTOS DE TRABAJO, marcados como tales, para ser reemplazados con datos reales tras
 30-60 dias de captura en el sistema. Lo que SI es real: 3 personas, 6 talleres atendidos y reparto
 en una zona acotada de Iztapalapa.
 
-Uso:  python i1_unit_economics_repartos_bellos.py
+Uso:  python i1_unit_economics_refaccionaria_reyes.py
 """
 import pandas as pd
 
@@ -58,7 +58,7 @@ def evaluar(factor, inversion, costo_mensual, beneficio_mensual, unico=0.0):
 
 
 if __name__ == "__main__":
-    print("=== UNIT ECONOMICS DEL CLIENTE TALLER: REPARTOS BELLOS ===")
+    print("=== UNIT ECONOMICS DEL CLIENTE TALLER: REFACCIONARIA REYES ===")
     print("(SUPUESTOS DE TRABAJO: el negocio no lleva registros; reemplazar con datos reales)\n")
     print(pd.DataFrame({k: unit_economics(v) for k, v in TALLER.items()}).T.to_string())
     a, b = unit_economics(TALLER["As-Is (sin sistema)"]), unit_economics(TALLER["To-Be (con TI)"])

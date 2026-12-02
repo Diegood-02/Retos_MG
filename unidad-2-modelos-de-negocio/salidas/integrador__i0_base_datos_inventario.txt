@@ -1,5 +1,5 @@
-=== BASE DE DATOS DE INVENTARIO: REPARTOS BELLOS (DATOS SIMULADOS) ===
-Archivo: repartos_bellos.db | Tablas: proveedores, productos, clientes, ventas, movimientos
+=== BASE DE DATOS DE INVENTARIO: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+Archivo: refaccionaria_reyes.db | Tablas: proveedores, productos, clientes, ventas, movimientos
 
   proveedores       4 registros
   productos       160 registros

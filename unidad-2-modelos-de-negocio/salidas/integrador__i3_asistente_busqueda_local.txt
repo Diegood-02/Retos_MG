@@ -1,4 +1,4 @@
-=== ASISTENTE DE BUSQUEDA LOCAL (IA EN EL MOSTRADOR): REPARTOS BELLOS ===
+=== ASISTENTE DE BUSQUEDA LOCAL (IA EN EL MOSTRADOR): REFACCIONARIA REYES ===
 Catalogo simulado | Modelo local TF-IDF (sin internet)
 
 Cliente: "balatas delanteras tsuru 2005"  (anio detectado: 2005)

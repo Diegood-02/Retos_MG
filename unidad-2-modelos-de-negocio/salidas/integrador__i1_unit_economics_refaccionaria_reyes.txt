@@ -1,4 +1,4 @@
-=== UNIT ECONOMICS DEL CLIENTE TALLER: REPARTOS BELLOS ===
+=== UNIT ECONOMICS DEL CLIENTE TALLER: REFACCIONARIA REYES ===
 (SUPUESTOS DE TRABAJO: el negocio no lleva registros; reemplazar con datos reales)
 
                      Contribucion_mensual      LTV     CAC  LTV/CAC  Payback_meses  Vida_media_meses

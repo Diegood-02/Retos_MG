@@ -1,6 +1,6 @@
 """
 Integrador (Modulo 2.1 - unit economics / analisis de datos): clasificacion ABC-XYZ del
-inventario de Repartos Bellos, costo de la merma y politica de reposicion.
+inventario de Refaccionaria Reyes, costo de la merma y politica de reposicion.
 
   ABC : por ingreso de los ultimos 12 meses (A = 80% del ingreso, B = siguiente 15%, C = ultimo 5%)
   XYZ : por variabilidad mensual de la demanda (CV <= 0.5 X, <= 1.0 Y, > 1.0 Z)
@@ -71,7 +71,7 @@ if __name__ == "__main__":
     prod, ven = cargar()
     df = reposicion(clasificar(prod, ven))
     valor = (df["stock"] * df["costo"])
-    print("=== ANALISIS ABC-XYZ, MERMA Y REPOSICION: REPARTOS BELLOS (DATOS SIMULADOS) ===\n")
+    print("=== ANALISIS ABC-XYZ, MERMA Y REPOSICION: REFACCIONARIA REYES (DATOS SIMULADOS) ===\n")
 
     print("--- Matriz ABC x XYZ (numero de SKU) ---")
     print(pd.crosstab(df["ABC"], df["XYZ"], margins=True, margins_name="Total").to_string())

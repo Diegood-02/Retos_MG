@@ -1,10 +1,10 @@
 # Unidad II: Modelos de Negocio (UPIICSA, Modelos de Gestión Informática)
 
-Caso integrador: **Repartos Bellos**, refaccionaria con reparto a talleres y público en Cerro de la Estrella, Iztapalapa (CDMX). El negocio hoy no registra entradas, salidas, ventas ni merma, así que **todos los datos de los scripts del integrador son simulados** y los supuestos financieros están marcados como tales.
+Caso integrador: **Refaccionaria Reyes**, refaccionaria con reparto a talleres y público en Cerro de la Estrella, Iztapalapa (CDMX). El negocio hoy no registra entradas, salidas, ventas ni merma, así que **todos los datos de los scripts del integrador son simulados** y los supuestos financieros están marcados como tales.
 
 ## Estructura
 
-- `integrador_repartos_bellos/`: 5 scripts del proyecto integrador (base de datos, unit economics, ABC-XYZ, asistente de búsqueda local, ruta de reparto).
+- `integrador_refaccionaria_reyes/`: 5 scripts del proyecto integrador (base de datos, unit economics, ABC-XYZ, asistente de búsqueda local, ruta de reparto).
 - `retos/`: 7 retos del profesor que piden código (los demás retos se resuelven a mano).
 - `casos/`: 15 scripts de los casos de estudio del material del profesor (formato reparado, lógica intacta).
 - `salidas/`: salida de cada script (`run_all.py`), gráficas y CSV.
@@ -24,15 +24,15 @@ Cada script también corre solo, por ejemplo `python retos/2_1_reto2_viabilidad_
 
 ## Qué capturar
 
-### Integrador (Repartos Bellos)
+### Integrador (Refaccionaria Reyes)
 
 | Subtema | Script | Comando | Captura sugerida |
 |---|---|---|---|
-| 2.1 | `integrador_repartos_bellos/i0_base_datos_inventario.py` | `python integrador_repartos_bellos/i0_base_datos_inventario.py` | Terminal completa: conteo de tablas, Q2 (stock muerto) y Q3 (top 10). |
-| 2.1 | `integrador_repartos_bellos/i1_unit_economics_repartos_bellos.py` | `python integrador_repartos_bellos/i1_unit_economics_repartos_bellos.py` | Tabla de unit economics As-Is vs To-Be y tabla de retorno (3 escenarios). |
-| 2.1 | `integrador_repartos_bellos/i2_abc_xyz_reposicion.py` | `python integrador_repartos_bellos/i2_abc_xyz_reposicion.py` | Matriz ABC x XYZ, merma económica y tabla de reposición. |
-| 2.2 | `integrador_repartos_bellos/i3_asistente_busqueda_local.py` | `python integrador_repartos_bellos/i3_asistente_busqueda_local.py` | Las 6 consultas del asistente (incluye la agotada y la no compatible). |
-| 2.2 | `integrador_repartos_bellos/i4_ruta_reparto.py` | `python integrador_repartos_bellos/i4_ruta_reparto.py` | Terminal + imagen salidas/ruta_reparto_optimizada.png. |
+| 2.1 | `integrador_refaccionaria_reyes/i0_base_datos_inventario.py` | `python integrador_refaccionaria_reyes/i0_base_datos_inventario.py` | Terminal completa: conteo de tablas, Q2 (stock muerto) y Q3 (top 10). |
+| 2.1 | `integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | `python integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | Tabla de unit economics As-Is vs To-Be y tabla de retorno (3 escenarios). |
+| 2.1 | `integrador_refaccionaria_reyes/i2_abc_xyz_reposicion.py` | `python integrador_refaccionaria_reyes/i2_abc_xyz_reposicion.py` | Matriz ABC x XYZ, merma económica y tabla de reposición. |
+| 2.2 | `integrador_refaccionaria_reyes/i3_asistente_busqueda_local.py` | `python integrador_refaccionaria_reyes/i3_asistente_busqueda_local.py` | Las 6 consultas del asistente (incluye la agotada y la no compatible). |
+| 2.2 | `integrador_refaccionaria_reyes/i4_ruta_reparto.py` | `python integrador_refaccionaria_reyes/i4_ruta_reparto.py` | Terminal + imagen salidas/ruta_reparto_optimizada.png. |
 
 ### Retos con código
 
@@ -68,7 +68,7 @@ Cada script también corre solo, por ejemplo `python retos/2_1_reto2_viabilidad_
 
 ## Notas
 
-- Datos de Repartos Bellos: simulados (semilla fija). Sustituir con datos reales tras 30-60 días de captura.
+- Datos de Refaccionaria Reyes: simulados (semilla fija). Sustituir con datos reales tras 30-60 días de captura.
 - `casos/2_1_caso1_nubeconta.py`: las cifras narradas en el PDF no coinciden con la salida del script; se conserva el código del profesor tal cual.
 - `casos/2_5_caso2_avotrace.py`: el hash cambia en cada corrida porque incluye la hora actual (comportamiento esperado).
 - El asistente de búsqueda es un prototipo local con TF-IDF; la fase futura (modelo local de embeddings/LLM, sensores y LED) está descrita en el documento, no implementada.

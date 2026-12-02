@@ -1,6 +1,6 @@
 """
 Integrador (Modulo 2.2 - patron Larga Cola / To-Be con IA local): asistente de busqueda para el
-mostrador de Repartos Bellos.
+mostrador de Refaccionaria Reyes.
 
 El asistente recibe lo que dice el cliente en lenguaje natural ("balatas delanteras tsuru 2005"),
 separa la PIEZA del VEHICULO, busca la pieza con TF-IDF de n-gramas de caracteres (tolera plurales,
@@ -92,7 +92,7 @@ class AsistenteMostrador:
 
 
 if __name__ == "__main__":
-    print("=== ASISTENTE DE BUSQUEDA LOCAL (IA EN EL MOSTRADOR): REPARTOS BELLOS ===")
+    print("=== ASISTENTE DE BUSQUEDA LOCAL (IA EN EL MOSTRADOR): REFACCIONARIA REYES ===")
     print("Catalogo simulado | Modelo local TF-IDF (sin internet)\n")
     a = AsistenteMostrador()
     for consulta in ["balatas delanteras tsuru 2005", "amortiguador trasero jetta", "filtro aceite chevy 2003",

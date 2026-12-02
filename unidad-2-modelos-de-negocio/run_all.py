@@ -17,8 +17,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 SALIDAS = RAIZ / "salidas"
-BLOQUES = ("integrador_repartos_bellos", "retos", "casos")
-ALIAS = {"integrador": "integrador_repartos_bellos"}
+BLOQUES = ("integrador_refaccionaria_reyes", "retos", "casos")
+ALIAS = {"integrador": "integrador_refaccionaria_reyes"}
 
 
 def scripts(bloque):

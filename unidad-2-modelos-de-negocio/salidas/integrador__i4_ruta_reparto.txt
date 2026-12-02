@@ -1,5 +1,5 @@
-=== PLANEACION DE RUTA DE REPARTO: REPARTOS BELLOS (DATOS SIMULADOS) ===
-Base: Local Repartos Bellos (aprox.) | Talleres: 6 | Combinaciones evaluadas: 720
+=== PLANEACION DE RUTA DE REPARTO: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+Base: Local Refaccionaria Reyes (aprox.) | Talleres: 6 | Combinaciones evaluadas: 720
 
 Orden de llegada (actual): Local -> T3 -> T6 -> T1 -> T4 -> T2 -> T5 -> Local
     29.5 km | 125 min | combustible $72.36 MXN
