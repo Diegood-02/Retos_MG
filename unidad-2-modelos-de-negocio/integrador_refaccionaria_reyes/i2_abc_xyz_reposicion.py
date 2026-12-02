@@ -89,7 +89,8 @@ if __name__ == "__main__":
     print(f"Capital inmovilizado a costo: ${v_muerto:,.0f} MXN ({v_muerto / valor.sum():.1%} del inventario)")
     print(f"Si se liquida recuperando {RECUPERACION_LIQUIDACION:.0%} del costo: se libera ${v_muerto * RECUPERACION_LIQUIDACION:,.0f} MXN y se pierde ${v_muerto * (1 - RECUPERACION_LIQUIDACION):,.0f} MXN")
 
-    print("\n--- Politica de reposicion: 10 SKU de clase A/B con mayor necesidad de pedido ---")
+    sug = df[(df["ABC"].isin(["A", "B"])) & (df["pedir"] > 0)].sort_values("pedir", ascending=False)
+    print(f"\n--- Politica de reposicion: {len(sug)} SKU de clase A/B por debajo de su punto de reorden (se muestran hasta 10) ---")
     cols = ["nombre", "ABC", "XYZ", "stock", "stock_seguridad", "punto_reorden", "pedir", "lead_time_dias"]
     sug = df[(df["ABC"].isin(["A", "B"])) & (df["pedir"] > 0)].sort_values("pedir", ascending=False)
     print(sug[cols].head(10).to_string() if len(sug) else "Ningun SKU A/B por debajo de su punto de reorden.")

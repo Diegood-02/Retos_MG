@@ -8,7 +8,7 @@ El script decide el orden de las paradas para:
   1) llegar a tiempo (cada pedido tiene una hora prometida),
   2) respetar la capacidad de carga de la bicicleta (si no cabe todo, hace dos o mas viajes),
   3) minimizar kilometros (esfuerzo) dentro de lo anterior.
-Resuelve el problema exactamente evaluando todas las combinaciones (6! = 720). Las fechas y horas
+Resuelve el problema exactamente evaluando todas las combinaciones (5! = 120 pedidos en bicicleta, tras excluir los que quedan fuera del radio). Las fechas y horas
 las calcula este codigo, no el modelo de lenguaje.
 
 DATOS SIMULADOS: coordenadas, pesos y horas prometidas son ficticios (cercanos a la estacion Periferico
