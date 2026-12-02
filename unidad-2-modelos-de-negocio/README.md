@@ -1,13 +1,15 @@
 # Unidad II: Modelos de Negocio (UPIICSA, Modelos de Gestión Informática)
 
-Caso integrador: **Refaccionaria Reyes**, refaccionaria con reparto a talleres y público en Cerro de la Estrella, Iztapalapa (CDMX). El negocio hoy no registra entradas, salidas, ventas ni merma, así que **todos los datos de los scripts del integrador son simulados** y los supuestos financieros están marcados como tales.
+Caso integrador: **Refaccionaria Reyes**, refaccionaria con reparto en bicicleta a talleres y público en Cerro de la Estrella, Iztapalapa (CDMX). El negocio hoy no registra entradas, salidas, ventas ni merma, así que **todos los datos de los scripts del integrador son simulados** y los supuestos financieros están marcados como tales.
+
+Decisión de diseño: reestructurar con lo que el negocio ya tiene y no sobreinvertir. El agente local corre en una PC sin GPU (modelo propuesto: NVIDIA Nemotron 3.5 Bolt E4B, ~4 GB de RAM).
 
 ## Estructura
 
-- `integrador_refaccionaria_reyes/`: 5 scripts del proyecto integrador (base de datos, unit economics, ABC-XYZ, asistente de búsqueda local, ruta de reparto).
+- `integrador_refaccionaria_reyes/`: 8 scripts del proyecto integrador (base de datos, unit economics, ABC-XYZ, asistente de búsqueda, ruta en bici, agente local, marketing y control de ventas con recibos).
 - `retos/`: 7 retos del profesor que piden código (los demás retos se resuelven a mano).
 - `casos/`: 15 scripts de los casos de estudio del material del profesor (formato reparado, lógica intacta).
-- `salidas/`: salida de cada script (`run_all.py`), gráficas y CSV.
+- `salidas/`: salida de cada script (`run_all.py`), gráficas, PDF y CSV.
 - `capturas/`: capturas de pantalla para la entrega.
 
 ## Cómo correr
@@ -15,7 +17,7 @@ Caso integrador: **Refaccionaria Reyes**, refaccionaria con reparto a talleres y
 ```bash
 uv venv
 uv pip install -r requirements.txt
-python run_all.py            # todo
+python run_all.py            # todo (30 scripts)
 python run_all.py --solo retos
 python run_all.py --lista
 ```
@@ -29,10 +31,13 @@ Cada script también corre solo, por ejemplo `python retos/2_1_reto2_viabilidad_
 | Subtema | Script | Comando | Captura sugerida |
 |---|---|---|---|
 | 2.1 | `integrador_refaccionaria_reyes/i0_base_datos_inventario.py` | `python integrador_refaccionaria_reyes/i0_base_datos_inventario.py` | Terminal completa: conteo de tablas, Q2 (stock muerto) y Q3 (top 10). |
-| 2.1 | `integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | `python integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | Tabla de unit economics As-Is vs To-Be y tabla de retorno (3 escenarios). |
+| 2.1 | `integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | `python integrador_refaccionaria_reyes/i1_unit_economics_refaccionaria_reyes.py` | Unit economics As-Is vs To-Be, inversión de la Fase 1 y tabla de retorno (3 escenarios). |
 | 2.1 | `integrador_refaccionaria_reyes/i2_abc_xyz_reposicion.py` | `python integrador_refaccionaria_reyes/i2_abc_xyz_reposicion.py` | Matriz ABC x XYZ, merma económica y tabla de reposición. |
 | 2.2 | `integrador_refaccionaria_reyes/i3_asistente_busqueda_local.py` | `python integrador_refaccionaria_reyes/i3_asistente_busqueda_local.py` | Las 6 consultas del asistente (incluye la agotada y la no compatible). |
-| 2.2 | `integrador_refaccionaria_reyes/i4_ruta_reparto.py` | `python integrador_refaccionaria_reyes/i4_ruta_reparto.py` | Terminal + imagen salidas/ruta_reparto_optimizada.png. |
+| 2.2 | `integrador_refaccionaria_reyes/i4_ruta_reparto.py` | `python integrador_refaccionaria_reyes/i4_ruta_reparto.py` | Ruta en bicicleta: actual vs optimizada, con horarios, y salidas/ruta_reparto_optimizada.png. |
+| 2.2 | `integrador_refaccionaria_reyes/i5_agente_local.py` | `python integrador_refaccionaria_reyes/i5_agente_local.py` | Modo respaldo o modelo local, y la línea 'Autoprueba: OK'. |
+| 2.3 | `integrador_refaccionaria_reyes/i6_agente_marketing.py` | `python integrador_refaccionaria_reyes/i6_agente_marketing.py` | Plan de la semana y 2-3 imágenes de salidas/marketing/ (promoción y nota informativa). |
+| 2.5 | `integrador_refaccionaria_reyes/i7_control_ventas_recibos.py` | `python integrador_refaccionaria_reyes/i7_control_ventas_recibos.py` | Venta rechazada, ventas con folio, estado de resultados y salidas/recibo_000001.pdf. |
 
 ### Retos con código
 
@@ -68,7 +73,9 @@ Cada script también corre solo, por ejemplo `python retos/2_1_reto2_viabilidad_
 
 ## Notas
 
-- Datos de Refaccionaria Reyes: simulados (semilla fija). Sustituir con datos reales tras 30-60 días de captura.
+- Datos de Refaccionaria Reyes: simulados (semilla fija). Sustituir con datos reales tras 30-60 días de captura. Las cifras del unit economics son supuestos a cotizar.
+- `i5_agente_local.py` funciona sin modelo (modo respaldo) y trae una autoprueba con servidor simulado. Para usar el modelo real: servidor compatible con la API de OpenAI (Ollama o llama.cpp) y las variables `LLM_BASE_URL` y `LLM_MODEL`. No se probó con el modelo real.
+- `i6_agente_marketing.py`: coloca fotos reales en `integrador_refaccionaria_reyes/fotos/<SKU>.jpg` y la imagen del negocio en `integrador_refaccionaria_reyes/assets/fondo_refaccionaria.jpg`. Todo queda como borrador; nada se publica solo.
+- `i7_control_ventas_recibos.py`: la nota de venta no es una factura. El CFDI 4.0 debe timbrarlo un PAC o el servicio gratuito del SAT; el script deja los datos listos pero no timbra. Confirmar con el contador.
 - `casos/2_1_caso1_nubeconta.py`: las cifras narradas en el PDF no coinciden con la salida del script; se conserva el código del profesor tal cual.
 - `casos/2_5_caso2_avotrace.py`: el hash cambia en cada corrida porque incluye la hora actual (comportamiento esperado).
-- El asistente de búsqueda es un prototipo local con TF-IDF; la fase futura (modelo local de embeddings/LLM, sensores y LED) está descrita en el documento, no implementada.
