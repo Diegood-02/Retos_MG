@@ -1,0 +1,11 @@
+=== AGENTE DE MARKETING: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+Lunes      PIEZA DE ALTA ROTACION   Anticongelante Sentra | texto: plantilla | 01_lunes_RR-0151.jpg
+Martes     NOTA INFORMATIVA         ¿Tus frenos rechinan? | texto: plantilla | 02_martes_nota.jpg
+Miércoles  PROMOCION PIEZA PARADA   Cables de bujía Jetta (promo $677.13) | texto: plantilla | 03_miercoles_RR-0054.jpg
+Jueves     PIEZA DE ALTA ROTACION   Cables de bujía Pointer | texto: plantilla | 04_jueves_RR-0080.jpg
+Viernes    PROMOCION PIEZA PARADA   Terminal de dirección Pointer (promo $537.65) | texto: plantilla | 05_viernes_RR-0079.jpg
+Sábado     NOTA INFORMATIVA         Filtro de aceite en cada cambio | texto: plantilla | 06_sabado_nota.jpg
+
+Guardrail de cifras: OK
+Borradores y plan guardados en: marketing/ (pendientes de aprobacion; publicar a mano)
+Tip: coloca la imagen del negocio en assets/fondo_refaccionaria.jpg y las fotos reales en fotos/<SKU>.jpg

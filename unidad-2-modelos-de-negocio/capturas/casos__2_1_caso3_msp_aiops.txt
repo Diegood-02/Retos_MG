@@ -1,0 +1,8 @@
+=== MOTOR AIOps: PREDICCIÓN DE FALLAS Y GENERACIÓN PREVENTIVA DE TICKETS ===
+
+Evaluación en Tiempo Real de Servidores Monitoreados:
+[SRV-APODACA-1] Riesgo de Caída en 48h: 43.2% -> OPERACIÓN NORMAL
+[SRV-APODACA-2] Riesgo de Caída en 48h: 100.0% -> TICKET CRÍTICO PREVENTIVO: Reemplazar disco y liberar memoria
+[SRV-APODACA-3] Riesgo de Caída en 48h: 29.2% -> OPERACIÓN NORMAL
+[SRV-APODACA-4] Riesgo de Caída en 48h: 100.0% -> TICKET CRÍTICO PREVENTIVO: Reemplazar disco y liberar memoria
+[SRV-APODACA-5] Riesgo de Caída en 48h: 100.0% -> TICKET CRÍTICO PREVENTIVO: Reemplazar disco y liberar memoria

@@ -1,0 +1,19 @@
+=== AGENTE LOCAL DEL MOSTRADOR: REFACCIONARIA REYES (DATOS SIMULADOS) ===
+Servidor LLM: http://127.0.0.1:11434/v1 | Modelo: nemotron-3.5-bolt | Temperatura: 0.3
+
+No hay servidor LLM en esa direccion: MODO RESPALDO (busqueda TF-IDF, sin modelo).
+Para activar el modelo: instalar Ollama, descargar Nemotron 3.5 Bolt E4B y volver a ejecutar.
+
+Cliente: "balatas delanteras tsuru 2005"
+  Respaldo: Balatas delanteras Tsuru: $127.49, hay 14 pzas, ubicacion PA-E5-N3.
+
+Cliente: "bateria ranger 2010"
+  Respaldo: Batería Ranger esta agotado (SKU RR-0004); se puede pedir al proveedor.
+
+Cliente: "algo para mi carro que hace ruido"
+  Respaldo: No encuentro una coincidencia clara; dime marca, modelo y anio del vehiculo.
+
+--- AUTOPRUEBA del bucle de herramientas (servidor HTTP simulado) ---
+    [herramienta] buscar_pieza({"consulta": "balatas delanteras tsuru 2005"})
+    Respuesta del agente: Balatas delanteras Tsuru: $127.49, existencia 14, en PA-E5-N3.
+Autoprueba: OK

@@ -1,0 +1,5 @@
+=== MOTOR DE EMPAREJAMIENTO LABORAL IA: CÓDIGO UPIICSA ===
+     Candidato                Mejor_Vacante  Compatibilidad_Pct         Estatus_Contratacion
+Carlos_Mendoza    SaaS_Fintech_CDMX_Backend                99.8 LISTO PARA ENTREVISTA (>85%)
+    Sofia_Lara ECommerce_US_Remote_Frontend                99.7 LISTO PARA ENTREVISTA (>85%)
+ Jorge_Ramirez  Cloud_Consulting_MTY_DevOps                98.3 LISTO PARA ENTREVISTA (>85%)

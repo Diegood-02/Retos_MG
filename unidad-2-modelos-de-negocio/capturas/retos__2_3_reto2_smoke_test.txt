@@ -1,0 +1,25 @@
+=== SMOKE TEST: TUTORIAS ACADEMICAS CON IA (IPN) ===
+CTA: Reserva tu lugar en la primera generacion de TutorIA-IPN: 3 tutorias con IA por solo $49 MXN de apartado (se descuentan de tu primer mes).
+Moneda de cambio: apartado de $49 MXN | Umbral ILI: 3%
+
+--- Escenario A (resultado fuerte) ---
+Visitantes: 1,800 | Clics en CTA: 310 (17.2%) | Registros: 160 (8.9%) | Apartados pagados: 90
+ILI observado: 5.00% (umbral 3%) | IC95% Wilson: [4.09%, 6.11%]
+Prueba binomial unilateral: p-valor = 3.234e-06 (alfa = 0.05)
+Costo de adquisicion validado: $27.78 MXN por apartado | Ingresos por apartados: $4,410 MXN
+VEREDICTO: HIPOTESIS VALIDADA: construir el MVP
+
+--- Escenario B (resultado ambiguo) ---
+Visitantes: 1,800 | Clics en CTA: 230 (12.8%) | Registros: 110 (6.1%) | Apartados pagados: 67
+ILI observado: 3.72% (umbral 3%) | IC95% Wilson: [2.94%, 4.70%]
+Prueba binomial unilateral: p-valor = 0.04561 (alfa = 0.05)
+Costo de adquisicion validado: $37.31 MXN por apartado | Ingresos por apartados: $3,283 MXN
+VEREDICTO: SENAL FAVORABLE PERO FRAGIL: ampliar la muestra antes de invertir
+
+--- Escenario C (resultado debil) ---
+Visitantes: 1,800 | Clics en CTA: 120 (6.7%) | Registros: 40 (2.2%) | Apartados pagados: 33
+ILI observado: 1.83% (umbral 3%) | IC95% Wilson: [1.31%, 2.56%]
+Prueba binomial unilateral: p-valor = 0.9993 (alfa = 0.05)
+Costo de adquisicion validado: $75.76 MXN por apartado | Ingresos por apartados: $1,617 MXN
+VEREDICTO: HIPOTESIS NO VALIDADA: pivotar la propuesta de valor
+

@@ -1,0 +1,10 @@
+=== MODELADO DE SOSTENIBILIDAD FINANCIERA: TELESALUD OAXACA ===
+ Clientes_B2B  Ingreso_B2B_USD  Fondo_Social_USD  Kioscos_Financiados  Consultas_Gratuitas_Mes  Utilidad_Retenida_USD
+            5           3000.0             600.0                    1                      300                 1800.0
+           10           6000.0            1200.0                    3                      900                 3600.0
+           15           9000.0            1800.0                    5                     1500                 5400.0
+           20          12000.0            2400.0                    6                     1800                 7200.0
+           25          15000.0            3000.0                    8                     2400                 9000.0
+           30          18000.0            3600.0                   10                     3000                10800.0
+           35          21000.0            4200.0                   12                     3600                12600.0
+           40          24000.0            4800.0                   13                     3900                14400.0

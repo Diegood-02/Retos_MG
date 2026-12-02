@@ -1,0 +1,6 @@
+=== MOTOR DE DESPACHO Y TARIFICACIÓN: AUTOAUXILIO MX ===
+Unidad Despachada: Grúas y Talleres Los Reyes (ID: GRUA-101)
+Distancia: 1.37 km | Tiempo de Arribo: 1.4 minutos
+Tarifa Total al Usuario: $672.38 MXN
+Pago al Mecánico/Grúa: $571.52 MXN
+Comisión AutoAuxilio MX (15%): $100.86 MXN

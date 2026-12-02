@@ -1,0 +1,39 @@
+=== ASISTENTE DE BUSQUEDA LOCAL (IA EN EL MOSTRADOR): REFACCIONARIA REYES ===
+Catalogo simulado | Modelo local TF-IDF (sin internet)
+
+Cliente: "balatas delanteras tsuru 2005"  (anio detectado: 2005)
+  1. Balatas delanteras Tsuru [RR-0001] | puntaje 1.20 | $127.49 | 14 pzas | ubicacion PA-E5-N3
+  2. Balatas traseras Tsuru [RR-0150] | puntaje 1.08 | $118.45 | 9 pzas | ubicacion PA-E1-N2
+  3. Balatas delanteras Civic [RR-0110] | puntaje 0.95 | $210.21 | 12 pzas | ubicacion PA-E6-N3
+  -> Asistente: esta en PA-E5-N3. LED (fase 2): {"zona":"PA","estante":"E5","nivel":"N3","led":"ON","color":"verde","segundos":30}
+
+Cliente: "amortiguador trasero jetta"
+  1. Amortiguador trasero Jetta [RR-0002] | puntaje 1.19 | $202.83 | 6 pzas | ubicacion PA-E1-N1
+  2. Amortiguador delantero Jetta [RR-0116] | puntaje 1.04 | $789.80 | 1 pzas | ubicacion PA-E3-N2
+  3. Amortiguador trasero Ranger [RR-0126] | puntaje 0.94 | $410.21 | 15 pzas | ubicacion PA-E5-N2
+  -> Asistente: esta en PA-E1-N1. LED (fase 2): {"zona":"PA","estante":"E1","nivel":"N1","led":"ON","color":"verde","segundos":30}
+
+Cliente: "filtro aceite chevy 2003"  (anio detectado: 2003)
+  1. Filtro de aceite Chevy [RR-0003] | puntaje 1.16 | $96.06 | 25 pzas | ubicacion PC-E4-N3
+  2. Filtro de aceite Pointer [RR-0028] | puntaje 0.91 | $79.64 | 5 pzas | ubicacion PC-E2-N2
+  3. Filtro de aceite Sentra [RR-0044] | puntaje 0.91 | $132.73 | 5 pzas | ubicacion PC-E5-N3
+  -> Asistente: esta en PC-E4-N3. LED (fase 2): {"zona":"PC","estante":"E4","nivel":"N3","led":"ON","color":"verde","segundos":30}
+
+Cliente: "bateria ranger 2010"  (anio detectado: 2010)
+  1. Batería Ranger [RR-0004] | puntaje 1.14 | $198.43 | SIN STOCK | ubicacion PB-E3-N3
+  2. Batería Tsuru [RR-0013] | puntaje 0.89 | $231.13 | 2 pzas | ubicacion PB-E4-N3
+  3. Batería Civic [RR-0057] | puntaje 0.89 | $200.18 | 9 pzas | ubicacion PB-E2-N2
+  -> Asistente: AGOTADO. Sugerir pedido a Distribuidora Central (sim.) (entrega en 2 dias) y ofrecer alternativa.
+
+Cliente: "pastillas de freno sentra"
+  1. Balatas delanteras Tsuru [RR-0001] | puntaje 0.88 | $127.49 | 14 pzas | ubicacion PA-E5-N3
+  2. Balatas delanteras Pointer [RR-0046] | puntaje 0.88 | $233.25 | 15 pzas | ubicacion PA-E3-N1
+  3. Balatas delanteras Chevy [RR-0156] | puntaje 0.88 | $428.36 | 7 pzas | ubicacion PA-E6-N3
+  -> Asistente: NO tengo esa pieza para Sentra. La mas parecida es Balatas delanteras Tsuru en PA-E5-N3; verificar compatibilidad antes de ofrecerla o pedir al proveedor.
+
+Cliente: "algo para mi carro que hace ruido"
+  1. Calavera Aveo [RR-0058] | puntaje 0.33 | $278.04 | 1 pzas | ubicacion PD-E6-N4
+  2. Calavera Tsuru [RR-0023] | puntaje 0.33 | $239.38 | 11 pzas | ubicacion PD-E1-N3
+  3. Calavera Corolla [RR-0059] | puntaje 0.33 | $168.81 | 5 pzas | ubicacion PD-E3-N1
+  -> Asistente: no encuentro una coincidencia clara; pide marca, modelo y anio del vehiculo.
+

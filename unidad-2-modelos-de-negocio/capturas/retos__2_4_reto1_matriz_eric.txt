@@ -1,0 +1,46 @@
+=== MATRIZ ERIC: LOGISTICA INVERSA PARA E-COMMERCE ===
+
+ELIMINAR:
+  - Recoleccion en domicilio con ventana de 8 horas
+  - Llamadas telefonicas para coordinar la devolucion
+  - Formularios en papel y guias impresas
+
+REDUCIR:
+  - Tiempo de reembolso al cliente (de 10 dias a 48 horas)
+  - Costo de transporte por ruta consolidada
+  - Merma por producto danado en regreso
+
+INCREMENTAR:
+  - Puntos de entrega en tiendas de conveniencia (cobertura)
+  - Trazabilidad en tiempo real en la app
+  - Tasa de reventa del producto devuelto
+
+CREAR:
+  - Inspeccion de calidad con vision por computadora en el punto de entrega
+  - Credito inmediato para recompra al devolver
+  - Mercado de reventa certificada (reacondicionado)
+
+=== AHORRO OPERATIVO POR DEVOLUCION PROCESADA ===
+                           Concepto  Tradicional_MXN
+            Recoleccion a domicilio             95.0
+Transporte a centro de distribucion             60.0
+                  Inspeccion manual             35.0
+                          Reempaque             20.0
+                Atencion al cliente             40.0
+ Merma (12% sobre producto de $450)             54.0
+                              TOTAL            304.0
+                           Concepto  Propuesta_MXN
+            Recoleccion a domicilio            0.0
+Transporte a centro de distribucion           40.0
+                  Inspeccion manual           18.0
+                          Reempaque           12.0
+                Atencion al cliente           10.0
+  Merma (5% sobre producto de $450)           22.5
+   Entrega en punto de conveniencia           45.0
+                              TOTAL          147.5
+
+Costo tradicional por devolucion: $304.00 | Propuesta: $147.50
+AHORRO POR DEVOLUCION: $156.50 MXN (51.5%)
+Con 12,000 devoluciones al mes: ahorro mensual $1,878,000 MXN | anual $22,536,000 MXN
+
+Lienzo estrategico guardado en: lienzo_estrategico_logistica_inversa.png

@@ -1,0 +1,20 @@
+=== VIABILIDAD SAAS: TABLA DE SENSIBILIDAD AL CHURN ===
+ARPU: $650.00 | Margen: 75% | Presupuesto M&V: $60,000.00 | Clientes nuevos/mes: 24
+CAC = $2,500.00 MXN
+
+Churn_mensual  LTV_MXN  LTV/CAC  Payback_meses  Vida_media_meses   Estatus
+           1% 48750.00    19.50            5.1             100.0 SALUDABLE
+           2% 24375.00     9.75            5.1              50.0 SALUDABLE
+           3% 16250.00     6.50            5.1              33.3 SALUDABLE
+           4% 12187.50     4.88            5.1              25.0 SALUDABLE
+           5%  9750.00     3.90            5.1              20.0 SALUDABLE
+           6%  8125.00     3.25            5.1              16.7 SALUDABLE
+           7%  6964.29     2.79            5.1              14.3   VIGILAR
+           8%  6093.75     2.44            5.1              12.5   VIGILAR
+           9%  5416.67     2.17            5.1              11.1   VIGILAR
+          10%  4875.00     1.95            5.1              10.0   VIGILAR
+
+--- RECOMENDACION DIRECTIVA ---
+Escenario base (churn 3.0%): LTV/CAC = 6.5x, Payback = 5.1 meses -> SALUDABLE.
+Punto de quiebre: el modelo mantiene LTV/CAC >= 3.0x solo mientras el churn mensual sea <= 6.50%.
+Recomendacion: ESCALAR la inversion en adquisicion; el churn actual tiene un colchon de 2.2x antes del punto de quiebre. Vigilar el churn cada mes.

@@ -1,0 +1,44 @@
+=== UNIT ECONOMICS DEL CLIENTE TALLER: REFACCIONARIA REYES ===
+(SUPUESTOS DE TRABAJO: el negocio no lleva registros; reemplazar con datos reales)
+
+                     Contribucion_mensual      LTV     CAC  LTV/CAC  Payback_meses  Vida_media_meses
+As-Is (sin sistema)                1800.0  40000.0  6000.0      6.7            3.3              22.0
+To-Be (con TI)                     2310.0  77000.0  4500.0     17.1            1.9              33.0
+
+El LTV del taller pasa de $40,000 a $77,000 MXN (1.9x) y el ratio LTV/CAC de 6.7x a 17.1x.
+Lectura: el ratio es alto porque adquirir un taller cuesta poco; el valor del sistema esta en RETENER (churn) y en servir mas barato.
+Con 6 talleres, retener un taller mas por un anio equivale a ~$27,720 MXN de contribucion.
+
+=== FASE 1: INVERSION MINIMA (una sola vez; cotizar cada rubro) ===
+Equipo local de IA (PC sin GPU, 8 nucleos, 16 GB de RAM, SSD)                      $15,000
+Implementacion: base de datos, catalogo, agentes y carga inicial del inventario    $20,000
+Lector de codigos de barras e impresora de tickets                                  $4,000
+Capacitacion del personal (3 personas)                                              $3,000
+TOTAL Fase 1: $42,000 MXN
+
+Costo mensual de operacion:
+Internet y energia del equipo    $700
+Mantenimiento y soporte          $500
+TOTAL: $1,200 MXN/mes
+Costos fiscales (impuestos, contador, facturacion): NO modelados; dependen de si el negocio se formaliza y de su regimen.
+
+Beneficios mensuales (escenario base):
+Menos merma por compras de baja rotacion                                    $3,000
+Ventas incrementales por disponibilidad (+8% sobre ~$135k/mes)              $2,900
+Menos tiempo de busqueda en mostrador                                       $1,200
+Reparto en bici planeado (tiempo del repartidor)                              $650
+Marketing automatizado (tiempo ahorrado, ~3 h/semana)                         $650
+Control de ingresos/egresos y recibos (cierre mas rapido, menos errores)      $800
+TOTAL beneficios: $9,200 MXN/mes
+
+=== RETORNO DE LA FASE 1 (36 meses, tasa 1.5% mensual) ===
+                                     Beneficio_neto_mensual  Payback_sin_capital_liberado  Payback_con_capital_liberado   VAN_36m  ROI_36m_%
+Conservador (60% de los beneficios)                  4320.0                           9.7                           1.6  112494.0      354.0
+Base (100%)                                          8000.0                           5.2                           0.9  214285.0      669.0
+Optimista (130%)                                    10760.0                           3.9                           0.7  290629.0      906.0
+Nota: el payback 'con capital liberado' cuenta la liquidacion unica del stock muerto; el 'sin capital liberado' es el piso prudente.
+
+Si el negocio ya tuviera un equipo que cumpla (sin comprar PC): inversion $27,000 | payback sin capital liberado 3.4 meses | VAN 36m $229,285
+
+=== FASE 2 (opcional): Sitio web con catalogo y pedidos, Sensores y luces LED por ubicacion ===
+Inversion $37,000 MXN. Recomendacion: aprobar la Fase 1 ya; la Fase 2 solo cuando 3-6 meses de datos reales confirmen el volumen.
